@@ -1,0 +1,11 @@
+.env
+.env.*
+!.env.example
+/cert/
+/certs/
+.data/
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+*.sqlite*

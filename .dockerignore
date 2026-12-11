@@ -1,0 +1,11 @@
+.git
+.env
+.env.*
+cert
+certs
+.data
+.venv
+.uv-cache
+**/__pycache__
+.pytest_cache
+*.sqlite*

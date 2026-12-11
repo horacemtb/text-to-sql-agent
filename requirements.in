@@ -1,0 +1,6 @@
+langchain>=1.2,<2
+langchain-gigachat>=0.5,<0.6
+langgraph-checkpoint-sqlite>=3,<4
+langfuse>=3.9,<4
+streamlit>=1.53,<2
+python-dotenv>=1.2,<2
